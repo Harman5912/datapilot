@@ -1,0 +1,1914 @@
+{
+  "updated": "2026-11-20",
+  "providers": [
+    {
+      "id": "openai",
+      "name": "OpenAI",
+      "kind": "openai",
+      "category": "Frontier lab",
+      "baseUrl": "https://api.openai.com/v1",
+      "docsUrl": "https://platform.openai.com/docs",
+      "keyUrl": "https://platform.openai.com/api-keys",
+      "envKey": "OPENAI_API_KEY",
+      "keyHint": "sk-...",
+      "models": [
+        {
+          "id": "gpt-6.2-astra-pro",
+          "label": "GPT-6.2 Astra Pro",
+          "tag": "Flagship"
+        },
+        {
+          "id": "gpt-6.2-astra",
+          "label": "GPT-6.2 Astra",
+          "tag": "Latest"
+        },
+        {
+          "id": "gpt-6.2-sol",
+          "label": "GPT-6.2 Sol",
+          "tag": "Balanced"
+        },
+        {
+          "id": "gpt-6.1-terra",
+          "label": "GPT-6.1 Terra"
+        },
+        {
+          "id": "gpt-6-luna",
+          "label": "GPT-6 Luna",
+          "tag": "Fast"
+        },
+        {
+          "id": "gpt-6.2-sol-pro",
+          "label": "GPT-6.2 Sol Pro"
+        },
+        {
+          "id": "gpt-6.1-terra-pro",
+          "label": "GPT-6.1 Terra Pro"
+        }
+      ]
+    },
+    {
+      "id": "anthropic",
+      "name": "Anthropic",
+      "kind": "anthropic",
+      "category": "Frontier lab",
+      "baseUrl": "https://api.anthropic.com/v1",
+      "docsUrl": "https://docs.anthropic.com",
+      "keyUrl": "https://console.anthropic.com/settings/keys",
+      "envKey": "ANTHROPIC_API_KEY",
+      "keyHint": "sk-ant-...",
+      "models": [
+        {
+          "id": "claude-fable-5.2",
+          "label": "Claude Fable 5.2",
+          "tag": "Flagship"
+        },
+        {
+          "id": "claude-opus-5.5",
+          "label": "Claude Opus 5.5"
+        },
+        {
+          "id": "claude-sonnet-5.5",
+          "label": "Claude Sonnet 5.5",
+          "tag": "Balanced"
+        },
+        {
+          "id": "claude-haiku-5.5",
+          "label": "Claude Haiku 5.5",
+          "tag": "Fast"
+        },
+        {
+          "id": "claude-mythos-5.2",
+          "label": "Claude Mythos 5.2",
+          "tag": "Restricted"
+        },
+        {
+          "id": "claude-opus-5",
+          "label": "Claude Opus 5"
+        },
+        {
+          "id": "claude-sonnet-5",
+          "label": "Claude Sonnet 5"
+        },
+        {
+          "id": "claude-fable-5.1",
+          "label": "Claude Fable 5.1"
+        }
+      ]
+    },
+    {
+      "id": "google",
+      "name": "Google Gemini",
+      "kind": "google",
+      "category": "Frontier lab",
+      "baseUrl": "https://generativelanguage.googleapis.com",
+      "docsUrl": "https://ai.google.dev/gemini-api/docs",
+      "keyUrl": "https://aistudio.google.com/app/apikey",
+      "envKey": "GEMINI_API_KEY",
+      "keyHint": "AIza...",
+      "models": [
+        {
+          "id": "gemini-4-neon",
+          "label": "Gemini 4 Neon",
+          "tag": "Latest"
+        },
+        {
+          "id": "gemini-4-hydrogen",
+          "label": "Gemini 4 Hydrogen"
+        },
+        {
+          "id": "gemini-4-carbon",
+          "label": "Gemini 4 Carbon"
+        },
+        {
+          "id": "gemini-4-argon",
+          "label": "Gemini 4 Argon"
+        },
+        {
+          "id": "gemini-3.5-flash",
+          "label": "Gemini 3.5 Flash",
+          "tag": "Free tier",
+          "free": true
+        },
+        {
+          "id": "gemini-3.5-flash-lite",
+          "label": "Gemini 3.5 Flash-Lite",
+          "tag": "Free tier",
+          "free": true
+        },
+        {
+          "id": "gemini-3.8-flash",
+          "label": "Gemini 3.8 Flash",
+          "tag": "Free tier",
+          "free": true
+        },
+        {
+          "id": "gemini-3.6-flash",
+          "label": "Gemini 3.6 Flash",
+          "tag": "Free tier",
+          "free": true
+        },
+        {
+          "id": "gemini-3.1-flash-lite",
+          "label": "Gemini 3.1 Flash-Lite",
+          "tag": "Free tier",
+          "free": true
+        },
+        {
+          "id": "gemini-3.1-pro-preview",
+          "label": "Gemini 3.1 Pro Preview"
+        },
+        {
+          "id": "gemini-2.5-pro",
+          "label": "Gemini 2.5 Pro",
+          "tag": "Free tier",
+          "free": true
+        },
+        {
+          "id": "gemini-2.5-flash",
+          "label": "Gemini 2.5 Flash",
+          "tag": "Free tier",
+          "free": true
+        },
+        {
+          "id": "gemini-2.5-flash-lite",
+          "label": "Gemini 2.5 Flash-Lite",
+          "tag": "Free tier",
+          "free": true
+        }
+      ],
+      "notes": "Flash, Flash-Lite and Gemma models include a free tier with a Google AI Studio key. Pro models require billing."
+    },
+    {
+      "id": "xai",
+      "name": "xAI Grok",
+      "kind": "openai",
+      "category": "Frontier lab",
+      "baseUrl": "https://api.x.ai/v1",
+      "docsUrl": "https://docs.x.ai",
+      "keyUrl": "https://console.x.ai",
+      "envKey": "XAI_API_KEY",
+      "keyHint": "xai-...",
+      "models": [
+        {
+          "id": "grok-4.7",
+          "label": "Grok 4.7",
+          "tag": "Latest"
+        },
+        {
+          "id": "grok-4.6",
+          "label": "Grok 4.6"
+        },
+        {
+          "id": "grok-4.5",
+          "label": "Grok 4.5"
+        },
+        {
+          "id": "grok-4.7-fast",
+          "label": "Grok 4.7 Fast",
+          "tag": "Fast"
+        }
+      ]
+    },
+    {
+      "id": "deepseek",
+      "name": "DeepSeek",
+      "kind": "openai",
+      "category": "Frontier lab",
+      "baseUrl": "https://api.deepseek.com/v1",
+      "docsUrl": "https://api-docs.deepseek.com",
+      "keyUrl": "https://platform.deepseek.com/api_keys",
+      "envKey": "DEEPSEEK_API_KEY",
+      "keyHint": "sk-...",
+      "models": [
+        {
+          "id": "deepseek-v4.1-flash",
+          "label": "DeepSeek V4.1 Flash",
+          "tag": "Latest"
+        },
+        {
+          "id": "deepseek-v4-pro-0813",
+          "label": "DeepSeek V4 Pro",
+          "tag": "Reasoning"
+        },
+        {
+          "id": "deepseek-v4-flash-0731",
+          "label": "DeepSeek V4 Flash",
+          "tag": "Fast"
+        },
+        {
+          "id": "deepseek-v4-flash",
+          "label": "DeepSeek V4 Flash"
+        },
+        {
+          "id": "deepseek-v4-pro",
+          "label": "DeepSeek V4 Pro"
+        },
+        {
+          "id": "deepseek-v4-flash-vision-exp",
+          "label": "DeepSeek V4 Flash Vision",
+          "tag": "Vision"
+        }
+      ]
+    },
+    {
+      "id": "qwen",
+      "name": "Alibaba Qwen",
+      "kind": "openai",
+      "category": "Frontier lab",
+      "baseUrl": "https://dashscope-intl.aliyuncs.com/compatible-mode/v1",
+      "docsUrl": "https://qwen.readthedocs.io",
+      "keyUrl": "https://bailian.console.alibabacloud.com",
+      "envKey": "DASHSCOPE_API_KEY",
+      "keyHint": "sk-...",
+      "models": [
+        {
+          "id": "qwen4-max",
+          "label": "Qwen4 Max",
+          "tag": "Latest"
+        },
+        {
+          "id": "qwen3.8-max-prime",
+          "label": "Qwen3.8 Max Prime",
+          "tag": "Flagship"
+        },
+        {
+          "id": "qwen3.8-omni-flash",
+          "label": "Qwen3.8 Omni Flash"
+        },
+        {
+          "id": "qwen3.8-flash",
+          "label": "Qwen3.8 Flash",
+          "tag": "Fast"
+        },
+        {
+          "id": "qwen3.8-max",
+          "label": "Qwen3.8 Max"
+        },
+        {
+          "id": "qwen3.8-max-0902",
+          "label": "Qwen3.8 Max (0902)"
+        },
+        {
+          "id": "qwen3.6",
+          "label": "Qwen3.6"
+        }
+      ]
+    },
+    {
+      "id": "moonshot",
+      "name": "Moonshot AI (Kimi)",
+      "kind": "openai",
+      "category": "Frontier lab",
+      "baseUrl": "https://api.moonshot.ai/v1",
+      "docsUrl": "https://platform.moonshot.ai/docs",
+      "keyUrl": "https://platform.moonshot.ai/console/api-keys",
+      "envKey": "MOONSHOT_API_KEY",
+      "keyHint": "sk-...",
+      "models": [
+        {
+          "id": "kimi-k3.1-pro",
+          "label": "Kimi K3.1 Pro",
+          "tag": "Latest"
+        },
+        {
+          "id": "kimi-k3.1-pro-highspeed",
+          "label": "Kimi K3.1 Pro Highspeed",
+          "tag": "Fast"
+        },
+        {
+          "id": "kimi-k3",
+          "label": "Kimi K3"
+        },
+        {
+          "id": "kimi-k3.1",
+          "label": "Kimi K3.1"
+        }
+      ]
+    },
+    {
+      "id": "zai",
+      "name": "Z.ai (GLM)",
+      "kind": "openai",
+      "category": "Frontier lab",
+      "baseUrl": "https://api.z.ai/api/paas/v4",
+      "docsUrl": "https://docs.z.ai",
+      "keyUrl": "https://z.ai/manage-apikey/apikey-list",
+      "envKey": "ZAI_API_KEY",
+      "keyHint": "...",
+      "models": [
+        {
+          "id": "glm-5.3-prime",
+          "label": "GLM 5.3 Prime",
+          "tag": "Flagship"
+        },
+        {
+          "id": "glm-5.3",
+          "label": "GLM 5.3",
+          "tag": "Latest"
+        },
+        {
+          "id": "glm-5.3-flash",
+          "label": "GLM 5.3 Flash",
+          "tag": "Fast"
+        },
+        {
+          "id": "glm-5.3-flashx",
+          "label": "GLM 5.3 FlashX"
+        },
+        {
+          "id": "glm-5.3-flashx-legal",
+          "label": "GLM 5.3 FlashX Legal"
+        }
+      ]
+    },
+    {
+      "id": "mistral",
+      "name": "Mistral AI",
+      "kind": "openai",
+      "category": "Frontier lab",
+      "baseUrl": "https://api.mistral.ai/v1",
+      "docsUrl": "https://docs.mistral.ai",
+      "keyUrl": "https://console.mistral.ai/api-keys",
+      "envKey": "MISTRAL_API_KEY",
+      "keyHint": "...",
+      "models": [
+        {
+          "id": "mistral-large-4-0",
+          "label": "Mistral Large 4",
+          "tag": "Latest"
+        },
+        {
+          "id": "pixtral-large-2502",
+          "label": "Pixtral Large 2502",
+          "tag": "Vision"
+        },
+        {
+          "id": "mistral-small-3.2-24b-instruct-2506",
+          "label": "Mistral Small 3.2",
+          "tag": "Fast"
+        },
+        {
+          "id": "codestral-2508",
+          "label": "Codestral 2508",
+          "tag": "Code"
+        },
+        {
+          "id": "mistral-large-4",
+          "label": "Mistral Large 4 (preview)"
+        }
+      ]
+    },
+    {
+      "id": "meta",
+      "name": "Meta AI (Muse)",
+      "kind": "openai",
+      "category": "Frontier lab",
+      "baseUrl": "https://api.meta.ai/v1",
+      "docsUrl": "https://ai.meta.com",
+      "keyUrl": "https://ai.meta.com",
+      "envKey": "META_API_KEY",
+      "keyHint": "...",
+      "models": [
+        {
+          "id": "muse-wonder",
+          "label": "Muse Wonder",
+          "tag": "Flagship"
+        },
+        {
+          "id": "muse-wonder-full",
+          "label": "Muse Wonder Full"
+        },
+        {
+          "id": "muse-spark-1.3",
+          "label": "Muse Spark 1.3"
+        },
+        {
+          "id": "muse-ember",
+          "label": "Muse Ember",
+          "tag": "Fast"
+        },
+        {
+          "id": "muse-spark-1.2",
+          "label": "Muse Spark 1.2"
+        },
+        {
+          "id": "muse-glimmer",
+          "label": "Muse Glimmer",
+          "tag": "Open weights"
+        }
+      ]
+    },
+    {
+      "id": "groq",
+      "name": "Groq",
+      "kind": "openai",
+      "category": "Fast inference",
+      "baseUrl": "https://api.groq.com/openai/v1",
+      "docsUrl": "https://console.groq.com/docs",
+      "keyUrl": "https://console.groq.com/keys",
+      "envKey": "GROQ_API_KEY",
+      "keyHint": "gsk_...",
+      "models": [
+        {
+          "id": "openai/gpt-oss-120b",
+          "label": "GPT-OSS 120B",
+          "tag": "Free tier",
+          "free": true
+        },
+        {
+          "id": "meta-llama/llama-4-maverick-17b-128e-instruct",
+          "label": "Llama 4 Maverick"
+        },
+        {
+          "id": "meta-llama/llama-4-scout-17b-16e-instruct",
+          "label": "Llama 4 Scout"
+        },
+        {
+          "id": "qwen/qwen3-32b",
+          "label": "Qwen3 32B"
+        },
+        {
+          "id": "openai/gpt-oss-20b",
+          "label": "GPT-OSS 20B",
+          "tag": "Free tier",
+          "free": true
+        },
+        {
+          "id": "qwen/qwen3.8-27b",
+          "label": "Qwen3.8 27B",
+          "tag": "Free tier",
+          "free": true
+        },
+        {
+          "id": "llama-3.3-70b-versatile",
+          "label": "Llama 3.3 70B"
+        }
+      ]
+    },
+    {
+      "id": "cerebras",
+      "name": "Cerebras",
+      "kind": "openai",
+      "category": "Fast inference",
+      "baseUrl": "https://api.cerebras.ai/v1",
+      "docsUrl": "https://inference-docs.cerebras.ai",
+      "keyUrl": "https://cloud.cerebras.ai",
+      "envKey": "CEREBRAS_API_KEY",
+      "keyHint": "csk-...",
+      "models": [
+        {
+          "id": "gpt-oss-120b",
+          "label": "GPT-OSS 120B",
+          "tag": "Free tier",
+          "free": true
+        },
+        {
+          "id": "llama-4-scout-17b-16e-instruct",
+          "label": "Llama 4 Scout"
+        },
+        {
+          "id": "qwen-3-coder-480b",
+          "label": "Qwen3 Coder 480B",
+          "tag": "Code"
+        },
+        {
+          "id": "qwen-3-235b-a22b-instruct-2507",
+          "label": "Qwen3 235B A22B"
+        },
+        {
+          "id": "llama3.1-8b",
+          "label": "Llama 3.1 8B",
+          "tag": "Free tier",
+          "free": true
+        }
+      ]
+    },
+    {
+      "id": "together",
+      "name": "Together AI",
+      "kind": "openai",
+      "category": "Open models",
+      "baseUrl": "https://api.together.xyz/v1",
+      "docsUrl": "https://docs.together.ai",
+      "keyUrl": "https://api.together.ai/settings/api-keys",
+      "envKey": "TOGETHER_API_KEY",
+      "keyHint": "...",
+      "models": [
+        {
+          "id": "deepseek-ai/DeepSeek-V4.1-Flash",
+          "label": "DeepSeek V4.1 Flash",
+          "tag": "Latest"
+        },
+        {
+          "id": "Qwen/Qwen4-Max",
+          "label": "Qwen4 Max"
+        },
+        {
+          "id": "meta-llama/Llama-4-Maverick-17B-128E-Instruct-FP8",
+          "label": "Llama 4 Maverick"
+        },
+        {
+          "id": "openai/gpt-oss-120b",
+          "label": "GPT-OSS 120B"
+        },
+        {
+          "id": "Qwen/Qwen3.8-Max",
+          "label": "Qwen3.8 Max"
+        },
+        {
+          "id": "meta-llama/Llama-3.3-70B-Instruct-Turbo",
+          "label": "Llama 3.3 70B Turbo"
+        },
+        {
+          "id": "moonshotai/Kimi-K3.1-Pro",
+          "label": "Kimi K3.1 Pro"
+        },
+        {
+          "id": "zai-org/GLM-5.3",
+          "label": "GLM 5.3"
+        }
+      ]
+    },
+    {
+      "id": "fireworks",
+      "name": "Fireworks AI",
+      "kind": "openai",
+      "category": "Open models",
+      "baseUrl": "https://api.fireworks.ai/inference/v1",
+      "docsUrl": "https://docs.fireworks.ai",
+      "keyUrl": "https://fireworks.ai/account/api-keys",
+      "envKey": "FIREWORKS_API_KEY",
+      "keyHint": "fw_...",
+      "models": [
+        {
+          "id": "accounts/fireworks/models/deepseek-v4.1-flash",
+          "label": "DeepSeek V4.1 Flash"
+        },
+        {
+          "id": "accounts/fireworks/models/qwen4-max",
+          "label": "Qwen4 Max"
+        },
+        {
+          "id": "accounts/fireworks/models/gpt-oss-120b",
+          "label": "GPT-OSS 120B"
+        },
+        {
+          "id": "accounts/fireworks/models/kimi-k3.1-pro",
+          "label": "Kimi K3.1 Pro"
+        },
+        {
+          "id": "accounts/fireworks/models/glm-5.3",
+          "label": "GLM 5.3"
+        },
+        {
+          "id": "accounts/fireworks/models/qwen3.8-27b",
+          "label": "Qwen3.8 27B"
+        }
+      ]
+    },
+    {
+      "id": "deepinfra",
+      "name": "DeepInfra",
+      "kind": "openai",
+      "category": "Open models",
+      "baseUrl": "https://api.deepinfra.com/v1/openai",
+      "docsUrl": "https://deepinfra.com/docs",
+      "keyUrl": "https://deepinfra.com/dash/api_keys",
+      "envKey": "DEEPINFRA_API_KEY",
+      "keyHint": "...",
+      "models": [
+        {
+          "id": "deepseek-ai/DeepSeek-V4.1-Flash",
+          "label": "DeepSeek V4.1 Flash"
+        },
+        {
+          "id": "Qwen/Qwen4-Max",
+          "label": "Qwen4 Max"
+        },
+        {
+          "id": "meta-llama/Llama-4-Maverick-17B-128E-Instruct-FP8",
+          "label": "Llama 4 Maverick"
+        },
+        {
+          "id": "moonshotai/Kimi-K3.1-Pro",
+          "label": "Kimi K3.1 Pro"
+        },
+        {
+          "id": "zai-org/GLM-5.3",
+          "label": "GLM 5.3"
+        },
+        {
+          "id": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+          "label": "Llama 4 Scout"
+        }
+      ]
+    },
+    {
+      "id": "openrouter",
+      "name": "OpenRouter",
+      "kind": "openai",
+      "category": "Aggregator",
+      "baseUrl": "https://openrouter.ai/api/v1",
+      "docsUrl": "https://openrouter.ai/docs",
+      "keyUrl": "https://openrouter.ai/keys",
+      "envKey": "OPENROUTER_API_KEY",
+      "keyHint": "sk-or-...",
+      "models": [
+        {
+          "id": "openai/gpt-6.2-astra",
+          "label": "GPT-6.2 Astra"
+        },
+        {
+          "id": "anthropic/claude-fable-5.2",
+          "label": "Claude Fable 5.2"
+        },
+        {
+          "id": "google/gemini-4-neon",
+          "label": "Gemini 4 Neon"
+        },
+        {
+          "id": "deepseek/deepseek-v4.1-flash",
+          "label": "DeepSeek V4.1 Flash"
+        },
+        {
+          "id": "x-ai/grok-4.7",
+          "label": "Grok 4.7"
+        },
+        {
+          "id": "google/gemini-3.5-flash",
+          "label": "Gemini 3.5 Flash",
+          "tag": "Free tier",
+          "free": true
+        },
+        {
+          "id": "openai/gpt-6.2-sol",
+          "label": "GPT-6.2 Sol"
+        },
+        {
+          "id": "openrouter/free",
+          "label": "Free Models Router",
+          "tag": "Auto free",
+          "free": true
+        },
+        {
+          "id": "nvidia/nemotron-3.5-super-vl:free",
+          "label": "Nemotron 3.5 Super VL",
+          "tag": "Free",
+          "free": true
+        },
+        {
+          "id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+          "label": "Nemotron 3 Ultra",
+          "tag": "Free",
+          "free": true
+        },
+        {
+          "id": "nvidia/nemotron-3.5-lightning:free",
+          "label": "Nemotron 3.5 Lightning",
+          "tag": "Free",
+          "free": true
+        },
+        {
+          "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+          "label": "Nemotron 3 Nano Omni",
+          "tag": "Free",
+          "free": true
+        },
+        {
+          "id": "google/gemma-4-31b-it:free",
+          "label": "Gemma 4 31B",
+          "tag": "Free",
+          "free": true
+        },
+        {
+          "id": "google/gemma-4-26b-a4b-it:free",
+          "label": "Gemma 4 26B A4B",
+          "tag": "Free",
+          "free": true
+        },
+        {
+          "id": "cohere/north-mini-code:free",
+          "label": "Cohere North Mini Code",
+          "tag": "Free",
+          "free": true
+        },
+        {
+          "id": "dots-studio/dots-3-note-preview:free",
+          "label": "Dots3 Note Preview",
+          "tag": "Free",
+          "free": true
+        },
+        {
+          "id": "recursive/flint-v1.0:free",
+          "label": "Recursive Flint",
+          "tag": "Free",
+          "free": true
+        },
+        {
+          "id": "baidu/ernie-5.5-flash-preview:free",
+          "label": "ERNIE 5.5 Flash Preview",
+          "tag": "Free",
+          "free": true
+        },
+        {
+          "id": "inclusionai/ling-3.2-flash:free",
+          "label": "Ling 3.2 Flash",
+          "tag": "Free",
+          "free": true
+        },
+        {
+          "id": "liquid/lfm-3-1.7b:free",
+          "label": "LFM 3 1.7B",
+          "tag": "Free",
+          "free": true
+        },
+        {
+          "id": "particle-ai/particle-1:free",
+          "label": "Particle-1",
+          "tag": "Free",
+          "free": true
+        },
+        {
+          "id": "thinkingmachines/inkling-2-small:free",
+          "label": "Inkling 2 Small",
+          "tag": "Free",
+          "free": true
+        }
+      ]
+    },
+    {
+      "id": "perplexity",
+      "name": "Perplexity",
+      "kind": "openai",
+      "category": "Search-augmented",
+      "baseUrl": "https://api.perplexity.ai",
+      "docsUrl": "https://docs.perplexity.ai",
+      "keyUrl": "https://www.perplexity.ai/settings/api",
+      "envKey": "PERPLEXITY_API_KEY",
+      "keyHint": "pplx-...",
+      "models": [
+        {
+          "id": "sonar-pro",
+          "label": "Sonar Pro",
+          "tag": "Flagship"
+        },
+        {
+          "id": "sonar-reasoning-pro",
+          "label": "Sonar Reasoning Pro"
+        },
+        {
+          "id": "sonar",
+          "label": "Sonar",
+          "tag": "Fast"
+        },
+        {
+          "id": "sonar-reasoning",
+          "label": "Sonar Reasoning"
+        },
+        {
+          "id": "sonar-deep-research",
+          "label": "Sonar Deep Research"
+        }
+      ]
+    },
+    {
+      "id": "cohere",
+      "name": "Cohere",
+      "kind": "openai",
+      "category": "Enterprise",
+      "baseUrl": "https://api.cohere.com/compatibility/v1",
+      "docsUrl": "https://docs.cohere.com",
+      "keyUrl": "https://dashboard.cohere.com/api-keys",
+      "envKey": "COHERE_API_KEY",
+      "keyHint": "...",
+      "models": [
+        {
+          "id": "command-a-03-2025",
+          "label": "Command A",
+          "tag": "Flagship"
+        },
+        {
+          "id": "command-r-plus-08-2024",
+          "label": "Command R+"
+        },
+        {
+          "id": "command-r-08-2024",
+          "label": "Command R",
+          "tag": "Fast"
+        }
+      ]
+    },
+    {
+      "id": "ai21",
+      "name": "AI21 Labs",
+      "kind": "openai",
+      "category": "Enterprise",
+      "baseUrl": "https://api.ai21.com/studio/v1",
+      "docsUrl": "https://docs.ai21.com",
+      "keyUrl": "https://studio.ai21.com/account/api-key",
+      "envKey": "AI21_API_KEY",
+      "keyHint": "...",
+      "models": [
+        {
+          "id": "jamba-1.5-large",
+          "label": "Jamba 1.5 Large",
+          "tag": "Flagship"
+        },
+        {
+          "id": "jamba-1.5-mini",
+          "label": "Jamba 1.5 Mini",
+          "tag": "Fast"
+        },
+        {
+          "id": "jamba-large-1.7",
+          "label": "Jamba Large 1.7"
+        },
+        {
+          "id": "jamba-mini-1.7",
+          "label": "Jamba Mini 1.7"
+        }
+      ]
+    },
+    {
+      "id": "upstage",
+      "name": "Upstage",
+      "kind": "openai",
+      "category": "Regional",
+      "baseUrl": "https://api.upstage.ai/v1",
+      "docsUrl": "https://developers.upstage.ai",
+      "keyUrl": "https://console.upstage.ai/api-keys",
+      "envKey": "UPSTAGE_API_KEY",
+      "keyHint": "up-...",
+      "models": [
+        {
+          "id": "solar-mini-4",
+          "label": "Solar Mini 4",
+          "tag": "Latest"
+        },
+        {
+          "id": "solar-pro-3",
+          "label": "Solar Pro 3"
+        },
+        {
+          "id": "solar-pro-2",
+          "label": "Solar Pro 2"
+        },
+        {
+          "id": "solar-mini-3",
+          "label": "Solar Mini 3"
+        }
+      ]
+    },
+    {
+      "id": "nvidia",
+      "name": "NVIDIA NIM",
+      "kind": "openai",
+      "category": "Enterprise",
+      "baseUrl": "https://integrate.api.nvidia.com/v1",
+      "docsUrl": "https://docs.nvidia.com/nim",
+      "keyUrl": "https://build.nvidia.com",
+      "envKey": "NVIDIA_API_KEY",
+      "keyHint": "nvapi-...",
+      "models": [
+        {
+          "id": "nvidia/nemotron-3.5-super-vl",
+          "label": "Nemotron 3.5 Super VL",
+          "tag": "Latest"
+        },
+        {
+          "id": "nvidia/nemotron-3.5-bolt-74b-a9b",
+          "label": "Nemotron 3.5 Bolt"
+        },
+        {
+          "id": "deepseek-ai/deepseek-v3.2",
+          "label": "DeepSeek V3.2"
+        },
+        {
+          "id": "nvidia/nemotron-3-ultra-550b-a55b",
+          "label": "Nemotron 3 Ultra"
+        },
+        {
+          "id": "nvidia/nemotron-3.5-lightning",
+          "label": "Nemotron 3.5 Lightning",
+          "tag": "Fast"
+        }
+      ]
+    },
+    {
+      "id": "sambanova",
+      "name": "SambaNova",
+      "kind": "openai",
+      "category": "Fast inference",
+      "baseUrl": "https://api.sambanova.ai/v1",
+      "docsUrl": "https://docs.sambanova.ai",
+      "keyUrl": "https://cloud.sambanova.ai/apis",
+      "envKey": "SAMBANOVA_API_KEY",
+      "keyHint": "...",
+      "models": [
+        {
+          "id": "Meta-Llama-4-Maverick-17B-128E-Instruct",
+          "label": "Llama 4 Maverick"
+        },
+        {
+          "id": "DeepSeek-V3.2",
+          "label": "DeepSeek V3.2"
+        },
+        {
+          "id": "Meta-Llama-4-Scout-17B-16E-Instruct",
+          "label": "Llama 4 Scout"
+        },
+        {
+          "id": "DeepSeek-V4.1-Flash",
+          "label": "DeepSeek V4.1 Flash"
+        },
+        {
+          "id": "Meta-Llama-3.3-70B-Instruct",
+          "label": "Llama 3.3 70B"
+        }
+      ]
+    },
+    {
+      "id": "nebius",
+      "name": "Nebius AI Studio",
+      "kind": "openai",
+      "category": "Open models",
+      "baseUrl": "https://api.studio.nebius.ai/v1",
+      "docsUrl": "https://docs.nebius.com/studio",
+      "keyUrl": "https://studio.nebius.com/settings/api-keys",
+      "envKey": "NEBIUS_API_KEY",
+      "keyHint": "...",
+      "models": [
+        {
+          "id": "deepseek-ai/DeepSeek-V4.1-Flash",
+          "label": "DeepSeek V4.1 Flash"
+        },
+        {
+          "id": "Qwen/Qwen4-Max",
+          "label": "Qwen4 Max"
+        },
+        {
+          "id": "meta-llama/Llama-4-Maverick-17B-128E-Instruct",
+          "label": "Llama 4 Maverick"
+        },
+        {
+          "id": "moonshotai/Kimi-K3.1-Pro",
+          "label": "Kimi K3.1 Pro"
+        },
+        {
+          "id": "zai-org/GLM-5.3",
+          "label": "GLM 5.3"
+        }
+      ]
+    },
+    {
+      "id": "hyperbolic",
+      "name": "Hyperbolic",
+      "kind": "openai",
+      "category": "Open models",
+      "baseUrl": "https://api.hyperbolic.xyz/v1",
+      "docsUrl": "https://docs.hyperbolic.xyz",
+      "keyUrl": "https://app.hyperbolic.xyz/settings",
+      "envKey": "HYPERBOLIC_API_KEY",
+      "keyHint": "...",
+      "models": [
+        {
+          "id": "deepseek-ai/DeepSeek-V4.1-Flash",
+          "label": "DeepSeek V4.1 Flash"
+        },
+        {
+          "id": "Qwen/Qwen4-Max",
+          "label": "Qwen4 Max"
+        },
+        {
+          "id": "meta-llama/Llama-3.3-70B-Instruct",
+          "label": "Llama 3.3 70B"
+        },
+        {
+          "id": "moonshotai/Kimi-K3",
+          "label": "Kimi K3"
+        },
+        {
+          "id": "zai-org/GLM-5.3",
+          "label": "GLM 5.3"
+        }
+      ]
+    },
+    {
+      "id": "novita",
+      "name": "Novita AI",
+      "kind": "openai",
+      "category": "Open models",
+      "baseUrl": "https://api.novita.ai/v3/openai",
+      "docsUrl": "https://novita.ai/docs",
+      "keyUrl": "https://novita.ai/settings/key-management",
+      "envKey": "NOVITA_API_KEY",
+      "keyHint": "sk_...",
+      "models": [
+        {
+          "id": "deepseek/deepseek-v4.1-flash",
+          "label": "DeepSeek V4.1 Flash"
+        },
+        {
+          "id": "qwen/qwen4-max",
+          "label": "Qwen4 Max"
+        },
+        {
+          "id": "meta-llama/llama-4-maverick-17b-128e-instruct-fp8",
+          "label": "Llama 4 Maverick"
+        },
+        {
+          "id": "moonshotai/kimi-k3.1-pro",
+          "label": "Kimi K3.1 Pro"
+        },
+        {
+          "id": "zai-org/glm-5.3",
+          "label": "GLM 5.3"
+        }
+      ]
+    },
+    {
+      "id": "featherless",
+      "name": "Featherless AI",
+      "kind": "openai",
+      "category": "Open models",
+      "baseUrl": "https://api.featherless.ai/v1",
+      "docsUrl": "https://featherless.ai/docs",
+      "keyUrl": "https://featherless.ai/account/api-keys",
+      "envKey": "FEATHERLESS_API_KEY",
+      "keyHint": "...",
+      "models": [
+        {
+          "id": "deepseek-ai/DeepSeek-V4.1-Flash",
+          "label": "DeepSeek V4.1 Flash"
+        },
+        {
+          "id": "Qwen/Qwen4-Max",
+          "label": "Qwen4 Max"
+        },
+        {
+          "id": "moonshotai/Kimi-K3",
+          "label": "Kimi K3"
+        },
+        {
+          "id": "zai-org/GLM-5.3",
+          "label": "GLM 5.3"
+        },
+        {
+          "id": "meta-llama/Llama-4-Maverick-17B-128E-Instruct",
+          "label": "Llama 4 Maverick"
+        }
+      ]
+    },
+    {
+      "id": "chutes",
+      "name": "Chutes",
+      "kind": "openai",
+      "category": "Open models",
+      "baseUrl": "https://llm.chutes.ai/v1",
+      "docsUrl": "https://docs.chutes.ai",
+      "keyUrl": "https://chutes.ai/app/api",
+      "envKey": "CHUTES_API_KEY",
+      "keyHint": "cpk_...",
+      "models": [
+        {
+          "id": "deepseek-ai/DeepSeek-V4.1-Flash",
+          "label": "DeepSeek V4.1 Flash"
+        },
+        {
+          "id": "Qwen/Qwen4-Max",
+          "label": "Qwen4 Max"
+        },
+        {
+          "id": "moonshotai/Kimi-K3.1-Pro",
+          "label": "Kimi K3.1 Pro"
+        },
+        {
+          "id": "zai-org/GLM-5.3",
+          "label": "GLM 5.3"
+        },
+        {
+          "id": "moonshotai/Kimi-K3",
+          "label": "Kimi K3"
+        }
+      ]
+    },
+    {
+      "id": "baseten",
+      "name": "Baseten",
+      "kind": "openai",
+      "category": "Open models",
+      "baseUrl": "https://inference.baseten.co/v1",
+      "docsUrl": "https://docs.baseten.co",
+      "keyUrl": "https://app.baseten.co/settings/api_keys",
+      "envKey": "BASETEN_API_KEY",
+      "keyHint": "...",
+      "models": [
+        {
+          "id": "deepseek-ai/DeepSeek-V4.1-Flash",
+          "label": "DeepSeek V4.1 Flash"
+        },
+        {
+          "id": "moonshotai/Kimi-K3.1-Pro",
+          "label": "Kimi K3.1 Pro"
+        },
+        {
+          "id": "openai/gpt-oss-120b",
+          "label": "GPT-OSS 120B"
+        },
+        {
+          "id": "Qwen/Qwen4-Max",
+          "label": "Qwen4 Max"
+        },
+        {
+          "id": "zai-org/GLM-5.3",
+          "label": "GLM 5.3"
+        }
+      ]
+    },
+    {
+      "id": "minimax",
+      "name": "MiniMax",
+      "kind": "openai",
+      "category": "Frontier lab",
+      "baseUrl": "https://api.minimax.io/v1",
+      "docsUrl": "https://platform.minimax.io/docs",
+      "keyUrl": "https://platform.minimax.io/user-center/basic-information/interface-key",
+      "envKey": "MINIMAX_API_KEY",
+      "keyHint": "...",
+      "models": [
+        {
+          "id": "MiniMax-M3.1-Flash",
+          "label": "MiniMax M3.1 Flash",
+          "tag": "Latest"
+        },
+        {
+          "id": "MiniMax-M3",
+          "label": "MiniMax M3",
+          "tag": "Flagship"
+        },
+        {
+          "id": "MiniMax-M3.1",
+          "label": "MiniMax M3.1"
+        },
+        {
+          "id": "MiniMax-M2.5",
+          "label": "MiniMax M2.5"
+        }
+      ]
+    },
+    {
+      "id": "stepfun",
+      "name": "StepFun",
+      "kind": "openai",
+      "category": "Frontier lab",
+      "baseUrl": "https://api.stepfun.com/v1",
+      "docsUrl": "https://platform.stepfun.com/docs",
+      "keyUrl": "https://platform.stepfun.com/interface-key",
+      "envKey": "STEPFUN_API_KEY",
+      "keyHint": "...",
+      "models": [
+        {
+          "id": "step-5-preview",
+          "label": "Step 5 Preview",
+          "tag": "Latest"
+        },
+        {
+          "id": "step-3",
+          "label": "Step 3"
+        },
+        {
+          "id": "step-2-16k",
+          "label": "Step 2 16K"
+        }
+      ]
+    },
+    {
+      "id": "hunyuan",
+      "name": "Tencent Hunyuan",
+      "kind": "openai",
+      "category": "Frontier lab",
+      "baseUrl": "https://api.hunyuan.cloud.tencent.com/v1",
+      "docsUrl": "https://cloud.tencent.com/document/product/1729",
+      "keyUrl": "https://console.cloud.tencent.com/hunyuan/api-key",
+      "envKey": "HUNYUAN_API_KEY",
+      "keyHint": "...",
+      "models": [
+        {
+          "id": "hunyuan-hy4",
+          "label": "Hunyuan Hy4",
+          "tag": "Latest"
+        },
+        {
+          "id": "hunyuan-hy4-flash",
+          "label": "Hunyuan Hy4 Flash",
+          "tag": "Fast"
+        },
+        {
+          "id": "hunyuan-t1",
+          "label": "Hunyuan T1",
+          "tag": "Reasoning"
+        },
+        {
+          "id": "hunyuan-turbos-latest",
+          "label": "Hunyuan TurboS"
+        },
+        {
+          "id": "hunyuan-pro",
+          "label": "Hunyuan Pro"
+        }
+      ]
+    },
+    {
+      "id": "baidu",
+      "name": "Baidu ERNIE",
+      "kind": "openai",
+      "category": "Regional",
+      "baseUrl": "https://qianfan.baidubce.com/v2",
+      "docsUrl": "https://cloud.baidu.com/doc/WENXINWORKSHOP",
+      "keyUrl": "https://console.bce.baidu.com/iam/#/iam/apikey/list",
+      "envKey": "QIANFAN_API_KEY",
+      "keyHint": "bce-v3/...",
+      "models": [
+        {
+          "id": "ernie-5.5-flash-preview",
+          "label": "ERNIE 5.5 Flash Preview",
+          "tag": "Latest"
+        },
+        {
+          "id": "ernie-light-dt-1.0",
+          "label": "ERNIE Light DT 1.0"
+        },
+        {
+          "id": "ernie-4.5-turbo-128k",
+          "label": "ERNIE 4.5 Turbo 128K"
+        },
+        {
+          "id": "ernie-5.5",
+          "label": "ERNIE 5.5"
+        },
+        {
+          "id": "ernie-x1.1-preview",
+          "label": "ERNIE X1.1 Preview",
+          "tag": "Reasoning"
+        }
+      ]
+    },
+    {
+      "id": "xiaomi",
+      "name": "Xiaomi MiMo",
+      "kind": "openai",
+      "category": "Open models",
+      "baseUrl": "https://api.xiaomi.com/v1",
+      "docsUrl": "https://xiaomi-mimo.github.io",
+      "keyUrl": "https://xiaomi.com",
+      "envKey": "XIAOMI_API_KEY",
+      "keyHint": "...",
+      "models": [
+        {
+          "id": "mimo-v2.6-pro",
+          "label": "MiMo V2.6 Pro",
+          "tag": "Flagship"
+        },
+        {
+          "id": "mimo-v2.6-pro-ultraspeed",
+          "label": "MiMo V2.6 Pro UltraSpeed",
+          "tag": "Fast"
+        },
+        {
+          "id": "mimo-v2.6-flash",
+          "label": "MiMo V2.6 Flash"
+        },
+        {
+          "id": "mimo-v2.6",
+          "label": "MiMo V2.6"
+        }
+      ]
+    },
+    {
+      "id": "inception",
+      "name": "Inception Labs",
+      "kind": "openai",
+      "category": "Fast inference",
+      "baseUrl": "https://api.inceptionlabs.ai/v1",
+      "docsUrl": "https://docs.inceptionlabs.ai",
+      "keyUrl": "https://platform.inceptionlabs.ai",
+      "envKey": "INCEPTION_API_KEY",
+      "keyHint": "...",
+      "models": [
+        {
+          "id": "mercury-3",
+          "label": "Mercury 3",
+          "tag": "Latest"
+        },
+        {
+          "id": "mercury-2.5",
+          "label": "Mercury 2.5"
+        },
+        {
+          "id": "mercury-2",
+          "label": "Mercury 2"
+        }
+      ]
+    },
+    {
+      "id": "sakana",
+      "name": "Sakana AI",
+      "kind": "openai",
+      "category": "Orchestration",
+      "baseUrl": "https://api.sakana.ai/v1",
+      "docsUrl": "https://sakana.ai",
+      "keyUrl": "https://sakana.ai",
+      "envKey": "SAKANA_API_KEY",
+      "keyHint": "...",
+      "models": [
+        {
+          "id": "fugu-max",
+          "label": "Fugu Max",
+          "tag": "Latest"
+        },
+        {
+          "id": "fugu-ultra-v2",
+          "label": "Fugu Ultra v2",
+          "tag": "Quality"
+        },
+        {
+          "id": "fugu-ultra",
+          "label": "Fugu Ultra"
+        }
+      ]
+    },
+    {
+      "id": "github",
+      "name": "GitHub Models",
+      "kind": "openai",
+      "category": "Aggregator",
+      "baseUrl": "https://models.github.ai/inference",
+      "docsUrl": "https://docs.github.com/en/github-models",
+      "keyUrl": "https://github.com/settings/tokens",
+      "envKey": "GITHUB_TOKEN",
+      "keyHint": "ghp_... or fine-grained token",
+      "models": [
+        {
+          "id": "openai/gpt-6.2-astra",
+          "label": "GPT-6.2 Astra",
+          "free": true,
+          "tag": "Free tier"
+        },
+        {
+          "id": "anthropic/claude-fable-5.2",
+          "label": "Claude Fable 5.2",
+          "free": true,
+          "tag": "Free tier"
+        },
+        {
+          "id": "deepseek/DeepSeek-V4.1-Flash",
+          "label": "DeepSeek V4.1 Flash",
+          "free": true,
+          "tag": "Free tier"
+        },
+        {
+          "id": "meta/Llama-4-Maverick-17B-128E-Instruct-FP8",
+          "label": "Llama 4 Maverick",
+          "free": true,
+          "tag": "Free tier"
+        },
+        {
+          "id": "openai/gpt-6.2-sol",
+          "label": "GPT-6.2 Sol",
+          "free": true,
+          "tag": "Free tier"
+        },
+        {
+          "id": "mistralai/Mistral-Large-4",
+          "label": "Mistral Large 4",
+          "free": true,
+          "tag": "Free tier"
+        },
+        {
+          "id": "meta/Llama-4-Scout-17B-16E-Instruct",
+          "label": "Llama 4 Scout",
+          "free": true,
+          "tag": "Free tier"
+        }
+      ],
+      "notes": "Free with a GitHub token, subject to GitHub Models rate limits."
+    },
+    {
+      "id": "azure-openai",
+      "name": "Azure OpenAI",
+      "kind": "openai",
+      "category": "Enterprise",
+      "baseUrl": "https://YOUR-RESOURCE.openai.azure.com/openai/v1",
+      "docsUrl": "https://learn.microsoft.com/azure/ai-services/openai",
+      "keyUrl": "https://portal.azure.com",
+      "envKey": "AZURE_OPENAI_API_KEY",
+      "keyHint": "Azure key",
+      "authHeader": "api-key",
+      "authPrefix": "",
+      "notes": "Replace YOUR-RESOURCE in the base URL and use your deployment name as the model.",
+      "models": [
+        {
+          "id": "gpt-6.2-astra",
+          "label": "GPT-6.2 Astra (deployment)"
+        },
+        {
+          "id": "gpt-6.2-sol",
+          "label": "GPT-6.2 Sol (deployment)"
+        },
+        {
+          "id": "gpt-6.1-terra",
+          "label": "GPT-6.1 Terra (deployment)"
+        },
+        {
+          "id": "gpt-6.2-astra-pro",
+          "label": "GPT-6.2 Astra Pro (deployment)"
+        }
+      ]
+    },
+    {
+      "id": "cloudflare",
+      "name": "Cloudflare Workers AI",
+      "kind": "openai",
+      "category": "Enterprise",
+      "baseUrl": "https://api.cloudflare.com/client/v4/accounts/YOUR_ACCOUNT_ID/ai/v1",
+      "docsUrl": "https://developers.cloudflare.com/workers-ai",
+      "keyUrl": "https://dash.cloudflare.com/profile/api-tokens",
+      "envKey": "CLOUDFLARE_API_KEY",
+      "keyHint": "Cloudflare API token",
+      "notes": "Free daily neuron allocation; replace YOUR_ACCOUNT_ID in the base URL.",
+      "models": [
+        {
+          "id": "@cf/openai/gpt-oss-120b",
+          "label": "GPT-OSS 120B",
+          "free": true,
+          "tag": "Free tier"
+        },
+        {
+          "id": "@cf/meta/llama-4-scout-17b-16e-instruct",
+          "label": "Llama 4 Scout",
+          "free": true,
+          "tag": "Free tier"
+        },
+        {
+          "id": "@cf/qwen/qwen3-30b-a3b-fp8",
+          "label": "Qwen3 30B A3B",
+          "free": true,
+          "tag": "Free tier"
+        },
+        {
+          "id": "@cf/meta/llama-4-maverick-17b-128e-instruct",
+          "label": "Llama 4 Maverick",
+          "free": true,
+          "tag": "Free tier"
+        },
+        {
+          "id": "@cf/mistral/mistral-small-3.2-24b-instruct",
+          "label": "Mistral Small 3.2",
+          "free": true,
+          "tag": "Free tier"
+        }
+      ]
+    },
+    {
+      "id": "vercel",
+      "name": "Vercel AI Gateway",
+      "kind": "openai",
+      "category": "Aggregator",
+      "baseUrl": "https://ai-gateway.vercel.sh/v1",
+      "docsUrl": "https://vercel.com/docs/ai-gateway",
+      "keyUrl": "https://vercel.com/dashboard/ai-gateway",
+      "envKey": "AI_GATEWAY_API_KEY",
+      "keyHint": "vck_...",
+      "models": [
+        {
+          "id": "openai/gpt-6.2-astra",
+          "label": "GPT-6.2 Astra"
+        },
+        {
+          "id": "anthropic/claude-fable-5.2",
+          "label": "Claude Fable 5.2"
+        },
+        {
+          "id": "google/gemini-4-neon",
+          "label": "Gemini 4 Neon"
+        },
+        {
+          "id": "openai/gpt-6.2-sol",
+          "label": "GPT-6.2 Sol"
+        },
+        {
+          "id": "xai/grok-4.7",
+          "label": "Grok 4.7"
+        }
+      ]
+    },
+    {
+      "id": "huggingface",
+      "name": "Hugging Face",
+      "kind": "openai",
+      "category": "Aggregator",
+      "baseUrl": "https://router.huggingface.co/v1",
+      "docsUrl": "https://huggingface.co/docs/inference-providers",
+      "keyUrl": "https://huggingface.co/settings/tokens",
+      "envKey": "HF_TOKEN",
+      "keyHint": "hf_...",
+      "models": [
+        {
+          "id": "deepseek-ai/DeepSeek-V4.1-Flash",
+          "label": "DeepSeek V4.1 Flash"
+        },
+        {
+          "id": "Qwen/Qwen4-Max",
+          "label": "Qwen4 Max"
+        },
+        {
+          "id": "moonshotai/Kimi-K3.1-Pro",
+          "label": "Kimi K3.1 Pro"
+        },
+        {
+          "id": "Qwen/Qwen3.8-Max",
+          "label": "Qwen3.8 Max"
+        },
+        {
+          "id": "zai-org/GLM-5.3",
+          "label": "GLM 5.3"
+        }
+      ]
+    },
+    {
+      "id": "scaleway",
+      "name": "Scaleway Generative APIs",
+      "kind": "openai",
+      "category": "Regional",
+      "baseUrl": "https://api.scaleway.ai/v1",
+      "docsUrl": "https://www.scaleway.com/en/docs/generative-apis",
+      "keyUrl": "https://console.scaleway.com/iam/api-keys",
+      "envKey": "SCALEWAY_API_KEY",
+      "keyHint": "...",
+      "models": [
+        {
+          "id": "qwen3-coder-30b-a3b-instruct",
+          "label": "Qwen3 Coder 30B"
+        },
+        {
+          "id": "llama-3.3-70b-instruct",
+          "label": "Llama 3.3 70B"
+        },
+        {
+          "id": "gemma-3-27b-it",
+          "label": "Gemma 3 27B"
+        },
+        {
+          "id": "qwen3-235b-a22b-instruct-2507",
+          "label": "Qwen3 235B A22B"
+        },
+        {
+          "id": "mistral-small-3.2-24b-instruct-2506",
+          "label": "Mistral Small 3.2"
+        }
+      ]
+    },
+    {
+      "id": "ovhcloud",
+      "name": "OVHcloud AI Endpoints",
+      "kind": "openai",
+      "category": "Regional",
+      "baseUrl": "https://oai.endpoints.kepler.ai.cloud.ovh.net/v1",
+      "docsUrl": "https://help.ovhcloud.com/csm/en-public-cloud-ai-endpoints",
+      "keyUrl": "https://endpoints.ai.cloud.ovh.net",
+      "envKey": "OVH_AI_KEY",
+      "keyHint": "...",
+      "models": [
+        {
+          "id": "Meta-Llama-3_3-70B-Instruct",
+          "label": "Llama 3.3 70B"
+        },
+        {
+          "id": "Qwen3-32B",
+          "label": "Qwen3 32B"
+        },
+        {
+          "id": "Mistral-Small-3.2-24B-Instruct-2506",
+          "label": "Mistral Small 3.2"
+        },
+        {
+          "id": "gpt-oss-120b",
+          "label": "GPT-OSS 120B"
+        },
+        {
+          "id": "Mistral-Large-4",
+          "label": "Mistral Large 4"
+        }
+      ]
+    },
+    {
+      "id": "ionos",
+      "name": "IONOS AI Model Hub",
+      "kind": "openai",
+      "category": "Regional",
+      "baseUrl": "https://openai.inference.de-txl.ionos.com/v1",
+      "docsUrl": "https://docs.ionos.com/cloud/ai",
+      "keyUrl": "https://cloud.ionos.com",
+      "envKey": "IONOS_API_KEY",
+      "keyHint": "...",
+      "models": [
+        {
+          "id": "meta-llama/Llama-3.3-70B-Instruct",
+          "label": "Llama 3.3 70B"
+        },
+        {
+          "id": "Qwen/Qwen3-32B",
+          "label": "Qwen3 32B"
+        },
+        {
+          "id": "mistralai/Mistral-Small-3.2-24B-Instruct-2506",
+          "label": "Mistral Small 3.2"
+        },
+        {
+          "id": "openai/gpt-oss-120b",
+          "label": "GPT-OSS 120B"
+        },
+        {
+          "id": "google/gemma-3-27b-it",
+          "label": "Gemma 3 27B"
+        }
+      ]
+    },
+    {
+      "id": "yandex",
+      "name": "Yandex Cloud AI",
+      "kind": "openai",
+      "category": "Regional",
+      "baseUrl": "https://llm.api.cloud.yandex.net/v1",
+      "docsUrl": "https://yandex.cloud/en/docs/foundation-models",
+      "keyUrl": "https://console.yandex.cloud",
+      "envKey": "YANDEX_API_KEY",
+      "keyHint": "IAM / API key",
+      "notes": "Yandex expects model URIs that include your folder ID (e.g. gpt://<folder>/yandexgpt/latest).",
+      "models": [
+        {
+          "id": "yandexgpt/latest",
+          "label": "YandexGPT Pro"
+        },
+        {
+          "id": "yandexgpt-lite/latest",
+          "label": "YandexGPT Lite"
+        },
+        {
+          "id": "llama-lite/latest",
+          "label": "Llama Lite"
+        },
+        {
+          "id": "yandexgpt-32k/latest",
+          "label": "YandexGPT 32K"
+        }
+      ]
+    },
+    {
+      "id": "databricks",
+      "name": "Databricks Foundation Models",
+      "kind": "openai",
+      "category": "Enterprise",
+      "baseUrl": "https://YOUR-WORKSPACE.cloud.databricks.com/serving-endpoints",
+      "docsUrl": "https://docs.databricks.com/en/machine-learning/foundation-models",
+      "keyUrl": "https://docs.databricks.com/en/dev-tools/auth/pat.html",
+      "envKey": "DATABRICKS_TOKEN",
+      "keyHint": "dapi...",
+      "notes": "Replace YOUR-WORKSPACE in the base URL with your Databricks workspace host.",
+      "models": [
+        {
+          "id": "databricks-claude-fable-5.2",
+          "label": "Claude Fable 5.2"
+        },
+        {
+          "id": "databricks-meta-llama-3-3-70b-instruct",
+          "label": "Llama 3.3 70B"
+        },
+        {
+          "id": "databricks-gpt-oss-120b",
+          "label": "GPT-OSS 120B"
+        },
+        {
+          "id": "databricks-claude-opus-5.5",
+          "label": "Claude Opus 5.5"
+        },
+        {
+          "id": "databricks-meta-llama-4-maverick",
+          "label": "Llama 4 Maverick"
+        }
+      ]
+    },
+    {
+      "id": "requesty",
+      "name": "Requesty Router",
+      "kind": "openai",
+      "category": "Aggregator",
+      "baseUrl": "https://router.requesty.ai/v1",
+      "docsUrl": "https://docs.requesty.ai",
+      "keyUrl": "https://app.requesty.ai/api-keys",
+      "envKey": "REQUESTY_API_KEY",
+      "keyHint": "...",
+      "models": [
+        {
+          "id": "openai/gpt-6.2-astra",
+          "label": "GPT-6.2 Astra"
+        },
+        {
+          "id": "anthropic/claude-fable-5.2",
+          "label": "Claude Fable 5.2"
+        },
+        {
+          "id": "google/gemini-4-neon",
+          "label": "Gemini 4 Neon"
+        },
+        {
+          "id": "google/gemini-3.5-flash",
+          "label": "Gemini 3.5 Flash",
+          "tag": "Free tier",
+          "free": true
+        },
+        {
+          "id": "deepseek/deepseek-v4.1-flash",
+          "label": "DeepSeek V4.1 Flash"
+        }
+      ]
+    },
+    {
+      "id": "portkey",
+      "name": "Portkey Gateway",
+      "kind": "openai",
+      "category": "Gateway",
+      "baseUrl": "https://api.portkey.ai/v1",
+      "docsUrl": "https://portkey.ai/docs",
+      "keyUrl": "https://app.portkey.ai/api-keys",
+      "envKey": "PORTKEY_API_KEY",
+      "keyHint": "...",
+      "authHeader": "x-portkey-api-key",
+      "authPrefix": "",
+      "notes": "Portkey can route to any configured provider; models use @provider/model syntax.",
+      "models": [
+        {
+          "id": "@openai/gpt-6.2-astra",
+          "label": "GPT-6.2 Astra"
+        },
+        {
+          "id": "@anthropic/claude-fable-5.2",
+          "label": "Claude Fable 5.2"
+        },
+        {
+          "id": "@google/gemini-4-neon",
+          "label": "Gemini 4 Neon"
+        },
+        {
+          "id": "@google/gemini-3.5-flash",
+          "label": "Gemini 3.5 Flash"
+        },
+        {
+          "id": "@openai/gpt-6.2-sol",
+          "label": "GPT-6.2 Sol"
+        }
+      ]
+    },
+    {
+      "id": "litellm",
+      "name": "LiteLLM Proxy",
+      "kind": "openai",
+      "category": "Gateway",
+      "baseUrl": "http://localhost:4000/v1",
+      "docsUrl": "https://docs.litellm.ai",
+      "keyUrl": "https://docs.litellm.ai/docs/proxy/quick_start",
+      "envKey": "LITELLM_API_KEY",
+      "keyHint": "sk-... (or leave blank)",
+      "notes": "Point the base URL at your self-hosted LiteLLM proxy.",
+      "models": [
+        {
+          "id": "gpt-6.2-astra",
+          "label": "GPT-6.2 Astra"
+        },
+        {
+          "id": "claude-fable-5.2",
+          "label": "Claude Fable 5.2"
+        },
+        {
+          "id": "gemini-4-neon",
+          "label": "Gemini 4 Neon"
+        },
+        {
+          "id": "gemini-3.5-flash",
+          "label": "Gemini 3.5 Flash"
+        },
+        {
+          "id": "gpt-6.2-sol",
+          "label": "GPT-6.2 Sol"
+        }
+      ]
+    },
+    {
+      "id": "unify",
+      "name": "Unify AI",
+      "kind": "openai",
+      "category": "Gateway",
+      "baseUrl": "https://api.unify.ai/v0",
+      "docsUrl": "https://docs.unify.ai",
+      "keyUrl": "https://console.unify.ai",
+      "envKey": "UNIFY_API_KEY",
+      "keyHint": "...",
+      "notes": "Unify routes with model@provider syntax.",
+      "models": [
+        {
+          "id": "gpt-6.2-astra@openai",
+          "label": "GPT-6.2 Astra"
+        },
+        {
+          "id": "claude-fable-5.2@anthropic",
+          "label": "Claude Fable 5.2"
+        },
+        {
+          "id": "gemini-4-neon@google",
+          "label": "Gemini 4 Neon"
+        },
+        {
+          "id": "gemini-3.5-flash@google",
+          "label": "Gemini 3.5 Flash"
+        },
+        {
+          "id": "gpt-6.2-sol@openai",
+          "label": "GPT-6.2 Sol"
+        }
+      ]
+    },
+    {
+      "id": "kluster",
+      "name": "Kluster.ai",
+      "kind": "openai",
+      "category": "Open models",
+      "baseUrl": "https://api.kluster.ai/v1",
+      "docsUrl": "https://docs.kluster.ai",
+      "keyUrl": "https://platform.kluster.ai/apikeys",
+      "envKey": "KLUSTER_API_KEY",
+      "keyHint": "...",
+      "models": [
+        {
+          "id": "deepseek-ai/DeepSeek-V4.1-Flash",
+          "label": "DeepSeek V4.1 Flash"
+        },
+        {
+          "id": "Qwen/Qwen4-Max",
+          "label": "Qwen4 Max"
+        },
+        {
+          "id": "openai/gpt-oss-120b",
+          "label": "GPT-OSS 120B"
+        },
+        {
+          "id": "moonshotai/Kimi-K3.1-Pro",
+          "label": "Kimi K3.1 Pro"
+        },
+        {
+          "id": "zai-org/GLM-5.3",
+          "label": "GLM 5.3"
+        }
+      ]
+    }
+  ]
+}

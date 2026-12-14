@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.env
+.env.*
+.chrome-test-profile*/
+server/data/*
+!server/data/.gitignore
+*.log
+.DS_Store
